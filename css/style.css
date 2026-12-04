@@ -102,6 +102,11 @@ img {
     display: block;
 }
 
+/* <picture> 只負責 webp／後備格式切換，不產生盒子，內層 img 照舊直接參與父層排版 */
+picture {
+    display: contents;
+}
+
 a {
     text-decoration: none;
     color: inherit;
